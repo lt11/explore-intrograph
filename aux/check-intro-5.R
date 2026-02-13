@@ -327,7 +327,8 @@ for (indS in dtCands$Sample_id) {
     p <- ggplot(dtP, aes(x = Win_mid / 1000,
                          y = Snp_density, color = Shared_win)) +
       geom_point(alpha = 0.2, shape = 16, size = 2) +
-      scale_color_manual(values = c(`FALSE` = "black", `T` = "red")) +
+      scale_color_manual(values = c(`FALSE` = "black", `TRUE` = "red"),
+                         na.value = "black") +
       labs(x = paste0("Genomic position (", chrFn, ")", " [kbp]"),
            y = "SNP density [N/bp]") +
       theme_bw() +
@@ -344,7 +345,8 @@ for (indS in dtCands$Sample_id) {
     p <- ggplot(dtP, aes(x = Win_mid / 1000,
                          y = Snp_density, color = Shared_win)) +
       geom_point(alpha = 0.2, shape = 16, size = 2) +
-      scale_color_manual(values = c(`FALSE` = "black", `T` = "red")) +
+      scale_color_manual(values = c(`FALSE` = "black", `TRUE` = "red"),
+                         na.value = "black") +
       labs(x = paste0("Genomic position (", chrFn, ")", " [kbp]"),
            y = "SNP density [N/bp]") +
       coord_cartesian(ylim = c(0, 0.2)) +
