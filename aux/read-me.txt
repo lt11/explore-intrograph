@@ -1,0 +1,19 @@
+# version 5
+
+Print also the number of consecutive ALT Sp alleles found (if there are at least 5 in a row) in the candidate.
+
+# version 4
+
+Windows with one ALT allele identical to Sp are in red.
+
+# version 3
+
+Instead of plotting a line, here we plot dots with an alpha.
+
+# version 2
+
+Instead of a single data-table with all the SNP data from all samples this versione builds one data-table (with the data for the plot) for each sample.
+
+# version 1
+
+It makes a possibly huge data-table with all the SNP data of all the samples.
